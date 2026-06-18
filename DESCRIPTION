@@ -1,0 +1,15 @@
+Package: checklistdummy
+Title: Dummy Package to Test Checklist
+Version: 0.0.0
+Authors@R: 
+    person("Thierry", "Onkelinx", , "thierry.onkelinx@inbo.be", role = c("aut", "cre"),
+           comment = c(ORCID = "0000-0001-8804-4216", affiliation = "Research Institute for Nature and Forest (INBO)"))
+Description: Only relevant for testing purposes.
+License: GPL-3.0
+URL: https://github.com/thierryo/checklistdummy
+BugReports: https://github.com/thierryo/checklistdummy/issues
+Encoding: UTF-8
+Config/citeme/keywords: checklist; test
+Language: en-GB
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 8.0.0

@@ -1,0 +1,17 @@
+citeme version: 0.1.3
+git: https://github.com/ThierryO
+info@muscardinus.be:
+  name:
+    en-GB: muscardinus
+  email: info@muscardinus.be
+  orcid: no
+  rightsholder: optional
+  funder: optional
+  publisher: optional
+  license:
+    package:
+      GPL-3.0: https://raw.githubusercontent.com/inbo/checklist/refs/heads/main/inst/generic_template/gplv3.md
+    project:
+      CC BY-SA 4.0: https://raw.githubusercontent.com/inbo/checklist/refs/heads/main/inst/generic_template/cc_by_sa_4_0.md
+    data:
+      CC BY-NC-SA 4.0: https://raw.githubusercontent.com/idleberg/Creative-Commons-Markdown/refs/heads/main/4.0/by-nc-sa.markdown

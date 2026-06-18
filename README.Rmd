@@ -1,0 +1,68 @@
+---
+output: github_document
+---
+
+<!-- README.md is generated from README.Rmd. Please edit that file -->
+
+```{r, include = FALSE}
+knitr::opts_chunk$set(
+  collapse = TRUE,
+  comment = "#>",
+  fig.path = file.path("man", "figures", "README-"),
+  out.width = "100%"
+)
+```
+
+<!-- badges: start -->
+![Language: en-GB](https://img.shields.io/badge/language-en--GB-c04384)
+[![GPL-3.0](https://img.shields.io/badge/License-GPL_3.0-brightgreen)](https://raw.githubusercontent.com/inbo/checklist/refs/heads/main/inst/generic_template/gplv3.md)
+![version: 0.0.0](https://img.shields.io/badge/version-0.0.0-c04384)
+[![Project Status: Concept - Minimal or no implementation has been done yet, or the repository is only intended to be a limited example, demo, or proof-of-concept.](https://www.repostatus.org/badges/latest/concept.svg)](https://www.repostatus.org/#concept)
+[![Lifecycle: experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
+[![Release](https://img.shields.io/github/release/thierryo/checklistdummy.svg)](https://github.com/thierryo/checklistdummy/releases)
+![GitHub Workflow Status](https://github.com/thierryo/checklistdummy/actions/workflows/check_on_main.yml/badge.svg)
+![GitHub repo size](https://img.shields.io/github/repo-size/thierryo/checklistdummy)
+![GitHub code size in bytes](https://img.shields.io/github/languages/code-size/thierryo/checklistdummy.svg)
+![r-universe name](https://thierryo.r-universe.dev/badges/:name?color=c04384)
+![r-universe package](https://thierryo.r-universe.dev/badges/checklistdummy)
+[![Codecov test coverage](https://codecov.io/gh/thierryo/checklistdummy/branch/main/graph/badge.svg)](https://app.codecov.io/gh/thierryo/checklistdummy?branch=main)
+<!-- badges: end -->
+
+# checklistdummy: Dummy package to test checklist
+
+[Onkelinx, Thierry![ORCID logo](https://info.orcid.org/wp-content/uploads/2019/11/orcid_16x16.png)](https://orcid.org/0000-0001-8804-4216)[^aut][^cre][^cph][^ctb][^fnd][^pbl][^rev][^INBO]
+
+[^aut]: author
+[^cre]: contact person
+[^cph]: copyright holder
+[^ctb]: contributor
+[^fnd]: funder
+[^pbl]: publisher
+[^rev]: reviewer
+[^INBO]: Research Institute for Nature and Forest (INBO)
+
+**keywords**:  checklist; test
+
+
+<!-- description: start -->
+Only relevant for testing purposes.
+<!-- description: end -->
+
+## Installation
+
+You can install the development version from
+[GitHub](https://github.com/) with:
+
+``` r
+# install.packages("remotes")
+remotes::install_git("https://github.com/thierryo/checklistdummy")
+```
+
+## Example
+
+This is a basic example which shows you how to solve a common problem:
+
+```{r example}
+library(checklistdummy)
+## basic example code
+```
